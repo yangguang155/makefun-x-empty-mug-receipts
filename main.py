@@ -1,4 +1,5 @@
 """Write the one-text entry to /output/entry.txt (offline)."""
+# The mug keeps receipts; the program just delivers the threat on time.
 import os
 
 ENTRY = "Refill me by 3:10 or I tell Priya whose drool made the 2:47 keyboard shine. I kept the ring stain. I keep receipts."

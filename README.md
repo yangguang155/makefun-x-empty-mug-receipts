@@ -33,3 +33,5 @@ library only.
   draft won 10/10, beating every decoy. Five mutation variants were
   then blind-judged against the original and the strong benchmark
   (21 pairs); the sharpened-ending variant won 6/6.
+- Final check before submitting: 115 characters, inside the
+  160-character gate, and the receipts line still lands last.
